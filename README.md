@@ -92,6 +92,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ctrip.com/)
 - [Documentation](https://connect.trip.com/doc/trip)
+- [Support](https://help.ctrip.com/)
 
 ## API Evangelist rating
 
